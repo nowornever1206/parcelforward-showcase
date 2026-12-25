@@ -2,7 +2,7 @@
 
 A web app for a network of parcel agencies in Vietnam that consolidate customers' goods and forward them abroad. Each handover is recorded, so it is always clear who holds a parcel.
 
-This repository is an overview only. The source code is private.
+This repository is an overview. Source code: [nowornever1206/parcelforward-source](https://github.com/nowornever1206/parcelforward-source).
 
 ## Screenshots
 
